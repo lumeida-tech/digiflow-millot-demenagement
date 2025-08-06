@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/services/page": "app/services/page.js",
+  "/quote/page": "app/quote/page.js",
+  "/about/page": "app/about/page.js",
+  "/legal/mentions-legales/page": "app/legal/mentions-legales/page.js",
+  "/legal/cgv/page": "app/legal/cgv/page.js",
+  "/legal/rgpd/page": "app/legal/rgpd/page.js"
+}
